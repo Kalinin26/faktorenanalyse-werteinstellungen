@@ -34,13 +34,13 @@ Die Lösung erwies sich in der Robustheitsprüfung als stabil.
 ## Dateien
 - `Voraussetzungsprüfung der Faktorenanalyse.R` – R-Skript zu den Voraussetzungen der Faktorenanalyse
 - `Durchführung der Faktorenanalyse.R` – R-Skript zu der Durchführung der Faktorenanalyse
-- `Voraussetzungsprüfung der Faktorenanalyse` - Ergebnisbericht zu den Voraussetzungen der Faktorenanalyse als pdf
-- `Durchführung Faktorenanalyse` - Ergebnisbericht zu der Durchführung der Faktorenanalyse als pdf
+- `Voraussetzungsprüfung der Faktorenanalyse.pdf` - Ergebnisbericht zu den Voraussetzungen der Faktorenanalyse als pdf
+- `Durchführung Faktorenanalyse.pdf` - Ergebnisbericht zu der Durchführung der Faktorenanalyse als pdf
 - `output/` – Excel-Exporte der Faktorlösungen und weitere Ergebnisdateien
-- `faktorenanalysen_paf_oblimin_2_3_4` – Ergebnisse der Faktorenanalyse in Excel
-- `Voraussetzungsprüfung FA` – Ergebnisse der Voraussetzungsprüfung in Excel
-- `robustheitscheck_3F_ohne_V13` – Ergebnisse des Robustheitschecks ohne Item 13 in Excel
-- `Histograms` – Histograme der Voraussetzungsprüfung als pdf
+- `faktorenanalysen_paf_oblimin_2_3_4.xlxs` – Ergebnisse der Faktorenanalyse in Excel
+- `Voraussetzungsprüfung FA.xlxs` – Ergebnisse der Voraussetzungsprüfung in Excel
+- `robustheitscheck_3F_ohne_V13^.xlxs` – Ergebnisse des Robustheitschecks ohne Item 13 in Excel
+- `Histograms.pdf` – Histograme der Voraussetzungsprüfung als pdf
 
 ## Hinweis zur Reproduktion
 Zum Ausführen des Skripts den Datensatz (`Dataset_02.sav`) von der oben
