@@ -32,8 +32,10 @@ Offenheit für Wandel, Selbst-Stärkung), 32.6 % Varianzaufklärung.
 Die Lösung erwies sich in der Robustheitsprüfung als stabil.
 
 ## Dateien
-- `Faktorenanalyse.R` – vollständiges Analyseskript
-- `Faktorenanalyse.pdf` – Ergebnisbericht (APA-orientiert)
+- `Voraussetzungsprüfung der Faktorenanalyse.R` – R-Skript zu den Voraussetzungen der Faktorenanalyse
+- `Durchführung der Faktorenanalyse.R` – R-Skript zu der Durchführung der Faktorenanalyse
+- `Voraussetzungsprüfung der Faktorenanalyse` - Ergebnisbericht zu den Voraussetzungen der Faktorenanalyse als pdf
+- `Durchführung Faktorenanalyse` - Ergebnisbericht zu der Durchführung der Faktorenanalyse als pdf
 - `output/` – Excel-Exporte der Faktorlösungen und weitere Ergebnisdateien
 - `faktorenanalysen_paf_oblimin_2_3_4` – Ergebnisse der Faktorenanalyse in Excel
 - `Voraussetzungsprüfung FA` – Ergebnisse der Voraussetzungsprüfung in Excel
