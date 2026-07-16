@@ -1,2 +1,45 @@
-# faktorenanalyse-werteinstellungen
-Explorative Faktorenanalyse in R: Eignungsprüfung, Faktorenzahl, PAF/Oblimin, Robustheitscheck (UZH-Lehrdatensatz)
+# Explorative Faktorenanalyse: Werteinstellungen Jugendlicher
+
+Portfolio-Projekt: vollständige explorative Faktorenanalyse in R – von der
+Eignungsprüfung über die Bestimmung der Faktorenzahl bis zur
+Robustheitsprüfung der finalen Lösung.
+
+## Fragestellung
+Lassen sich 16 Items zu Werteinstellungen von Jugendlichen auf wenige
+zugrunde liegende Wertedimensionen zurückführen?
+
+## Daten
+Lehrbeispiel-Datensatz der Methodenberatung der Universität Zürich
+(n = 1506 Jugendliche, 16 Items, sechsstufige Likert-Skala).
+Der Datensatz ist nicht Teil dieses Repositories und kann auf der Seite
+der UZH-Methodenberatung heruntergeladen werden:
+https://www.methodenberatung.uzh.ch/de/datenanalyse_spss/interdependenz/reduktion/faktor.html
+
+## Methoden
+- Eignungsprüfung: deskriptive Kennwerte (Schiefe, Kurtosis),
+  Shapiro-Wilk-Tests, KMO/MSAi, Korrelationsmatrix, inverse
+  Korrelationsmatrix, Bartlett-Test
+- Bestimmung der Faktorenzahl: Parallelanalyse, MAP-Test, Screeplot,
+  Kaiser-Guttman-Kriterium; systematischer Vergleich der 2-, 3- und
+  4-Faktoren-Lösung
+- Extraktion: Hauptachsenanalyse (PAF); Rotation: Oblimin
+  (Entscheidung über die Phi-Matrix)
+- Robustheitsprüfung der finalen Lösung ohne das doppelladende Item 13
+
+## Zentrale Ergebnisse
+Drei inhaltlich klar interpretierbare Faktoren (Sicherheit und Anpassung,
+Offenheit für Wandel, Selbst-Stärkung), 32.6 % Varianzaufklärung.
+Die Lösung erwies sich in der Robustheitsprüfung als stabil.
+
+## Dateien
+- `Faktorenanalyse.R` – vollständiges Analyseskript
+- `Faktorenanalyse.pdf` – Ergebnisbericht (APA-orientiert)
+- `output/` – Excel-Exporte der Faktorlösungen und weitere Ergebnisdateien
+- `faktorenanalysen_paf_oblimin_2_3_4` – Ergebnisse der Faktorenanalyse in Excel
+- `Voraussetzungsprüfung FA` – Ergebnisse der Voraussetzungsprüfung in Excel
+- `robustheitscheck_3F_ohne_V13` – Ergebnisse des Robustheitschecks ohne Item 13 in Excel
+- `Histograms` – Histograme der Voraussetzungsprüfung als pdf
+
+## Hinweis zur Reproduktion
+Zum Ausführen des Skripts den Datensatz (`Dataset_02.sav`) von der oben
+verlinkten UZH-Seite herunterladen und in den Projektordner legen.
